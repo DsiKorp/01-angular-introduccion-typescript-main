@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+.bdbcopilot/
+.agents/
+AGENTS.md
