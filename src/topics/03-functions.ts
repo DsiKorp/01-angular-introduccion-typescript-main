@@ -41,6 +41,7 @@ const strider: Character = {
 
 healCharacter(strider, 10);
 healCharacter(strider, 50);
+//strider.hp += 100;
 
 
 strider.showHp();

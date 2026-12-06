@@ -15,8 +15,12 @@ const passenger2: Passenger = {
 
 const returnChildrenNumber = (passenger: Passenger): number => {
 
+    // if(!passenger.children) {
+    //     return 0;
+    // }
+
     const howManyChildren = passenger.children?.length || 0;
-    // const howManyChildren = passenger.children!.length;
+    //  const howManyChildren = passenger.children!.length;
 
     console.log(passenger.name, howManyChildren);
 

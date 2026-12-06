@@ -30,7 +30,7 @@ const superHeroe: SuperHero = {
 
 
 const address = superHeroe.showAddress();
-console.log( address );
+console.log( {address} );
 
 
 

@@ -24,8 +24,9 @@ const audioPlayer: AudioPlayer = {
 
 const song = 'New Song';
 
-const { song: anotherSong, songDuration: duration, details } = audioPlayer;
-const { author } = details;
+// Destructuring objects, renoming the song property to anotherSong, and songDuration to duration
+const { song: anotherSong, songDuration: duration, details: { author } } = audioPlayer;
+//const { author } = details;
 
 // console.log('Song: ', anotherSong );
 // console.log('Duration: ', duration );
@@ -33,6 +34,7 @@ const { author } = details;
 // console.log('Author: ', author );
 
 
+// Destructuring arrays, trunks no esta definido, por lo que se le asigna un valor por defecto
 const [, , trunks = 'Not found']: string[] = ['Goku', 'Vegeta'];
 
 

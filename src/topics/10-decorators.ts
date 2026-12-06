@@ -1,6 +1,4 @@
-function classDecorator<T extends { new(...args: any[]): {} }>(
-    constructor: T
-) {
+function classDecorator< T extends { new(...args: any[]): {} }>( constructor: T ) {
     return class extends constructor {
         newProperty = 'New Property';
         hello = 'override';
@@ -11,7 +9,6 @@ function classDecorator<T extends { new(...args: any[]): {} }>(
 
 @classDecorator
 export class SuperClass {
-
 
     public myProperty: string = 'Abc123';
 

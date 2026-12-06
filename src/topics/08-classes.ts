@@ -12,6 +12,7 @@ export class Person {
 
 }
 
+// herencia
 // export class Hero extends Person {
 
 //     constructor(
@@ -23,6 +24,8 @@ export class Person {
 //     }
 
 // }
+
+// Composición
 export class Hero {
 
     // public person: Person;
